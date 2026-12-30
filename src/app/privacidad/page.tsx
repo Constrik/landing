@@ -66,10 +66,10 @@ export default function PrivacidadPage() {
                   editor de BC3
                 </a>
                 , tratamos tu nombre, tu correo electrónico de empresa, el
-                nombre de tu empresa, datos técnicos de la solicitud (dirección
+                nombre de tu empresa, tu teléfono si nos lo das, datos técnicos de la solicitud (dirección
                 IP y navegador) y el uso que haces del editor, para darte
                 acceso, dar soporte, evitar abusos, saber cómo se usa y
-                contactarte. Podremos enviarte información sobre productos y
+                contactarte por email o por teléfono. Podremos enviarte información sobre productos y
                 servicios de Constrik similares (art. 21.2 de la LSSI); puedes
                 oponerte en cualquier momento escribiendo a info@constrik.com.
                 Registramos el alta y tu interés en otras funciones en nuestra
