@@ -441,21 +441,18 @@ export const PRODUCTS: Product[] = [
         alt: "Armado de un forjado reticular: las barras localizadas en el plano y sus kg",
         width: 1500,
         height: 743,
-        example: false,
       },
       {
         src: "/img/producto/planos-puertas-plano",
         alt: "Puertas identificadas en la planta por su código, con el recuento frente al BC3",
         width: 1500,
         height: 743,
-        example: false,
       },
       {
         src: "/img/producto/planos-armado-tabla",
         alt: "Kg de armado por elemento y planta, comparados con el BC3",
         width: 1500,
         height: 700,
-        example: false,
       },
       {
         src: "/img/producto/planos-clasificados",
