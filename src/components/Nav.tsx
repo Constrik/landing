@@ -1,7 +1,7 @@
 import { CtaButton } from "./CtaButton";
 import { Logo } from "./Logo";
 import type { Tweaks } from "@/lib/tweaks";
-import { TRIAL_PATH } from "@/lib/trial";
+import { EDITOR_PATH } from "@/lib/trial";
 
 export function Nav({ t }: { t: Tweaks }) {
   return (
@@ -46,9 +46,9 @@ export function Nav({ t }: { t: Tweaks }) {
               Iniciar sesión
             </a>
           )}
-          <CtaButton variant="outline" size="sm" href={TRIAL_PATH} className="max-sm:px-3">
-            <span className="sm:hidden">Prueba gratis</span>
-            <span className="hidden sm:inline">Probar gratis con tu BC3</span>
+          <CtaButton variant="outline" size="sm" href={EDITOR_PATH} className="max-sm:px-3">
+            <span className="sm:hidden">BC3 gratis</span>
+            <span className="hidden sm:inline">Editor de BC3 gratis</span>
           </CtaButton>
           <CtaButton
             variant="primary"

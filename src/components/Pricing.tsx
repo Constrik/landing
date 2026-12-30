@@ -1,6 +1,6 @@
 import { CtaButton } from "./CtaButton";
 import type { Tweaks } from "@/lib/tweaks";
-import { TRIAL_PATH } from "@/lib/trial";
+import { EDITOR_PATH } from "@/lib/trial";
 
 const FEATURES = [
   "Auditoría BC3/IFC/Planos",
@@ -32,17 +32,17 @@ export function Pricing({ t }: { t: Tweaks }) {
             </p>
             <div className="mt-8 rounded-xl border border-slate-200 bg-slate-50 p-5 max-w-md">
               <p className="font-semibold text-slate-900 text-[15px]">
-                ¿Quieres verlo antes con tu presupuesto?
+                ¿Solo necesitas abrir un BC3?
               </p>
               <p className="mt-1.5 text-[14px] text-slate-600 leading-relaxed">
-                Sube un BC3 y recibe gratis el BC3 con los descompuestos y el
-                Excel de costes directos con una pestaña por oficio.
+                Usa nuestro editor gratis: abre, edita y exporta tus BC3 desde el
+                navegador, sin instalar nada.
               </p>
               <a
-                href={TRIAL_PATH}
+                href={EDITOR_PATH}
                 className="mt-3 inline-flex items-center gap-1.5 text-[14px] font-medium text-slate-900 underline underline-offset-4 hover:no-underline"
               >
-                Probar gratis con mi BC3 <span aria-hidden>→</span>
+                Abrir el editor gratis <span aria-hidden>→</span>
               </a>
             </div>
           </div>
@@ -78,8 +78,8 @@ export function Pricing({ t }: { t: Tweaks }) {
               ))}
             </ul>
             <div className="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-end gap-3">
-              <CtaButton variant="outline" size="md" href={TRIAL_PATH}>
-                Probar gratis con tu BC3
+              <CtaButton variant="outline" size="md" href={EDITOR_PATH}>
+                Editor de BC3 gratis
               </CtaButton>
               <CtaButton variant="primary" size="md" href={t.bookingUrl} target="_blank">
                 Pedir una demo

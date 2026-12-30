@@ -3,7 +3,7 @@
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { CtaButton } from "./CtaButton";
-import { TRIAL_PATH, trialFetch } from "@/lib/trial";
+import { EDITOR_PATH, trialFetch } from "@/lib/trial";
 
 type State =
   | { kind: "ready" }
@@ -76,8 +76,8 @@ export function TrialConfirm({ bookingUrl }: { bookingUrl: string }) {
         </h1>
         <p className="mt-4 text-[15px] text-slate-600 leading-relaxed">{state.message}</p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <CtaButton href={TRIAL_PATH} variant="primary">
-            Volver a subir el BC3
+          <CtaButton href={EDITOR_PATH} variant="primary">
+            Ir al editor de BC3
           </CtaButton>
           <CtaButton href={bookingUrl} variant="outline" target="_blank">
             Pedir una demo

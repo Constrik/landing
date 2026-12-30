@@ -20,7 +20,7 @@ export default function PrivacidadPage() {
           Política de privacidad
         </h1>
         <p className="mt-3 text-sm text-slate-500">
-          Última actualización: octubre de 2026
+          Última actualización: diciembre de 2026
         </p>
 
         <div className="mt-8 space-y-8 text-[15px] leading-relaxed text-slate-700">
@@ -61,24 +61,37 @@ export default function PrivacidadPage() {
                 gestionar la relación comercial.
               </li>
               <li>
-                <strong>Prueba gratuita con tu BC3.</strong> Si usas la prueba
-                de{" "}
-                <a href="/prueba" className="text-navy underline hover:no-underline">
-                  constrik.com/prueba
+                <strong>Editor de BC3 gratis.</strong> Si te registras en el{" "}
+                <a href="/editor-bc3" className="text-navy underline hover:no-underline">
+                  editor de BC3
                 </a>
-                , tratamos tu correo electrónico de empresa, el fichero BC3 que
-                subes y datos técnicos de la solicitud (dirección IP y
-                navegador) para procesar el presupuesto, enviarte el resultado,
-                evitar abusos y contactarte en relación con la prueba. El
-                presupuesto se usa únicamente para generar tu resultado: no se
-                incorpora a ninguna base de precios ni se comparte. Como
-                usuario de la prueba, podremos enviarte información sobre
-                productos y servicios de Constrik similares a los que has
-                probado (art. 21.2 de la LSSI); puedes oponerte en cualquier
-                momento escribiendo a info@constrik.com o desde cualquiera de
-                nuestras comunicaciones. Registramos la solicitud en nuestra
-                herramienta de gestión comercial (HubSpot). Para verificar que
-                no eres un robot usamos Cloudflare Turnstile.
+                , tratamos tu nombre, tu correo electrónico de empresa, el
+                nombre de tu empresa, datos técnicos de la solicitud (dirección
+                IP y navegador) y el uso que haces del editor, para darte
+                acceso, dar soporte, evitar abusos, saber cómo se usa y
+                contactarte. Podremos enviarte información sobre productos y
+                servicios de Constrik similares (art. 21.2 de la LSSI); puedes
+                oponerte en cualquier momento escribiendo a info@constrik.com.
+                Registramos el alta y tu interés en otras funciones en nuestra
+                herramienta de gestión comercial (HubSpot) y usamos Cloudflare
+                Turnstile para verificar que no eres un robot. Las personas
+                registradas con el mismo dominio de correo ven los mismos BC3.
+                De los datos personales que contengan esos ficheros es
+                responsable tu empresa y Constrik los trata como encargado,
+                según las{" "}
+                <a
+                  href="https://app.constrik.com/legal/condiciones-editor-bc3"
+                  className="text-navy underline hover:no-underline"
+                >
+                  condiciones de uso del editor
+                </a>
+                .
+              </li>
+              <li>
+                <strong>Prueba gratuita por correo (ya no disponible).</strong>{" "}
+                Si la usaste, tu presupuesto se empleó únicamente para generar tu
+                resultado: no se incorporó a ninguna base de precios ni se
+                compartió.
               </li>
               <li>
                 <strong>Datos de navegación (analítica).</strong> Con tu
@@ -101,8 +114,8 @@ export default function PrivacidadPage() {
               La atención de tu solicitud se basa en tu consentimiento y/o en la
               aplicación de medidas precontractuales. El envío de comunicaciones
               comerciales y la analítica web se basan en tu consentimiento,
-              salvo las que enviamos a usuarios de la prueba gratuita sobre
-              productos similares, que se basan en el art. 21.2 de la LSSI. El
+              salvo las que enviamos a usuarios del editor gratis y de la
+              antigua prueba sobre productos similares, que se basan en el art. 21.2 de la LSSI. El
               mantenimiento de la seguridad del sitio se basa en nuestro interés
               legítimo.
             </p>
@@ -114,7 +127,9 @@ export default function PrivacidadPage() {
               Conservamos tus datos mientras dure la relación o el interés
               mutuo y, posteriormente, durante los plazos legalmente exigibles.
               Los datos de analítica se conservan según los plazos del proveedor.
-              En la prueba gratuita, el fichero BC3 y los resultados se borran a
+              En el editor gratis, los BC3 se conservan hasta que los quites o se
+              dé de baja la cuenta, y se suprimen en un máximo de 90 días tras
+              la baja. En la antigua prueba por correo, el fichero BC3 y los resultados se borran a
               los 30 días; el correo y la constancia de tu solicitud se conservan
               mientras haya interés comercial mutuo o hasta que te opongas.
             </p>

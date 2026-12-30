@@ -1,6 +1,12 @@
 import type { Feature } from "@/lib/products";
 
-export function ProductFeatures({ features }: { features: Feature[] }) {
+export function ProductFeatures({
+  features,
+  title = "Lo que hace por tu equipo",
+}: {
+  features: Feature[];
+  title?: string;
+}) {
   return (
     <section id="caracteristicas" className="bg-slate-50/70">
       <div className="max-w-6xl mx-auto px-6 lg:px-8 py-20">
@@ -9,7 +15,7 @@ export function ProductFeatures({ features }: { features: Feature[] }) {
             Características
           </p>
           <h2 className="font-logo text-[#1A1A2E] text-[clamp(28px,4vw,44px)] leading-[1.1] tracking-tight">
-            Lo que hace por tu equipo
+            {title}
           </h2>
         </div>
         <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

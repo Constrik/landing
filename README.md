@@ -22,7 +22,8 @@ landing/
     ├── app/
     │   ├── page.tsx       # home
     │   ├── [slug]/        # una página por producto (SSG)
-    │   ├── prueba/        # prueba gratis con BC3 (formulario + confirmación)
+    │   ├── editor-bc3/    # editor de BC3 gratis (lleva al registro de la app)
+    │   ├── prueba/        # solo la confirmación de la antigua prueba por email
     │   ├── aviso-legal/ · privacidad/ · cookies/ · politica-sistema-gestion/
     │   ├── layout.tsx     # metadatos, JSON-LD, GTM, banner de cookies
     │   ├── sitemap.ts · robots.ts

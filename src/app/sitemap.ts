@@ -30,11 +30,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.1,
     }),
   );
-  const prueba: MetadataRoute.Sitemap[number] = {
-    url: `${SITE_URL}/prueba`,
+  const editor: MetadataRoute.Sitemap[number] = {
+    url: `${SITE_URL}/editor-bc3`,
     lastModified: now,
     changeFrequency: "monthly",
     priority: 0.9,
   };
-  return [home, prueba, ...productPages, ...legal];
+  return [home, editor, ...productPages, ...legal];
 }
