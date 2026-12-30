@@ -28,7 +28,8 @@ const SITE_URL = "https://constrik.com";
 const SITE_NAME = "Constrik";
 const DESCRIPTION =
   "Constrik es una plataforma de Inteligencia Artificial para los departamentos de estudios de las constructoras. Reduce los plazos de estudios, centraliza el conocimiento, reduce errores en las licitaciones y prepara la obra para que sea más eficiente.";
-const OG_IMAGE = `${SITE_URL}/assets/constrik-icon-navy-bg.png`;
+const LOGO = `${SITE_URL}/assets/constrik-icon-navy-bg.png`;
+const OG_IMAGE = `${SITE_URL}/assets/og-constrik.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -67,7 +68,7 @@ export const metadata: Metadata = {
       {
         url: OG_IMAGE,
         width: 1200,
-        height: 1200,
+        height: 630,
         alt: "Constrik",
       },
     ],
@@ -111,7 +112,7 @@ const jsonLd = {
       name: SITE_NAME,
       legalName: "Constrik Intelligence SL",
       url: SITE_URL,
-      logo: OG_IMAGE,
+      logo: LOGO,
       description: DESCRIPTION,
       email: "info@constrik.com",
       vatID: "B88773114",
@@ -141,22 +142,6 @@ const jsonLd = {
       operatingSystem: "Web",
       description: DESCRIPTION,
       url: SITE_URL,
-      offers: {
-        "@type": "Offer",
-        price: "250",
-        priceCurrency: "EUR",
-        priceSpecification: {
-          "@type": "UnitPriceSpecification",
-          price: "250",
-          priceCurrency: "EUR",
-          unitText: "estudio",
-          referenceQuantity: {
-            "@type": "QuantitativeValue",
-            value: "1",
-            unitText: "estudio",
-          },
-        },
-      },
       provider: { "@id": `${SITE_URL}#organization` },
       hasPart: PRODUCTS.map((p) => ({
         "@type": "SoftwareApplication",

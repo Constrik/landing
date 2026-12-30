@@ -26,7 +26,7 @@ export type Step = {
 };
 
 export type Screenshot = {
-  /** Ruta bajo /public */
+  /** Ruta bajo /public SIN extensión: existen <src>-800.webp y <src>-1500.webp */
   src: string;
   alt: string;
   width: number;
@@ -157,13 +157,13 @@ export const PRODUCTS: Product[] = [
     ],
     screenshots: [
       {
-        src: "/img/producto/licitacion-costes.jpg",
+        src: "/img/producto/licitacion-costes",
         alt: "Costes directos de un estudio agrupados por oficio, con el origen de cada precio",
         width: 1486,
         height: 696,
       },
       {
-        src: "/img/producto/licitacion-ofertas.jpg",
+        src: "/img/producto/licitacion-ofertas",
         alt: "Petición de oferta a subcontratas generada desde el comparativo de un oficio",
         width: 1486,
         height: 696,
@@ -211,7 +211,7 @@ export const PRODUCTS: Product[] = [
     howItWorks: [
       {
         title: "Sube tus BC3 históricos",
-        description: "Por interfaz o conectándolos a tu Presto. También puedes empezar de cero y dejar que el histórico se llene a medida que ganas obras.",
+        description: "De Presto a Constrik y de vuelta: exportas tus BC3 y los subes, y lo que trabajas en Constrik lo bajas para seguir en Presto. También puedes empezar de cero y dejar que el histórico se llene a medida que ganas obras.",
       },
       {
         title: "Constrik entiende cada partida",
@@ -252,7 +252,7 @@ export const PRODUCTS: Product[] = [
     ],
     screenshots: [
       {
-        src: "/img/producto/precios-referencias.jpg",
+        src: "/img/producto/precios-referencias",
         alt: "Rango de precio de una partida con las referencias de las que sale",
         width: 1486,
         height: 696,
@@ -264,7 +264,7 @@ export const PRODUCTS: Product[] = [
     name: "Detector de Interferencias IFC",
     shortName: "Interferencias",
     category: "BIM",
-    headline: "Detección de interferencias IFC sin falsos positivos",
+    headline: "Las interferencias que importan, casi sin falsos positivos",
     tagline:
       "Comparación geométrica real entre las disciplinas del modelo IFC. De cada 100 colisiones que detecta, más de 95 son reales.",
     description:
@@ -341,7 +341,7 @@ export const PRODUCTS: Product[] = [
     ],
     screenshots: [
       {
-        src: "/img/producto/interferencias-visor.jpg",
+        src: "/img/producto/interferencias-visor",
         alt: "Visor 3D enfocado en una interferencia entre estructura e instalaciones",
         width: 1486,
         height: 696,
@@ -350,16 +350,26 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: "planos",
-    name: "Análisis Automático de Planos PDF",
+    name: "Análisis Automático de Planos PDF y DWG",
     shortName: "Planos",
     category: "BIM",
     headline: "Lee, mide y clasifica tus planos sin abrir el AutoCAD",
     tagline:
-      "Sube el PDF de planos. Constrik clasifica cada página, detecta la escala, te deja medir con el ratón y extrae los datos estructurados que necesitas para presupuestar.",
+      "Sube tus planos en PDF o DWG. Constrik los clasifica, calcula los kg de armado, localiza puertas, ventanas y tabiques, y lo compara todo con tu BC3.",
     description:
-      "Constrik combina lectura de planos por IA con un visor PDF interactivo para clasificar páginas de proyecto (planta, sección, cuadro de pilares…), proponer escala automática y permitir medición a escala real desde el navegador.",
-    audience: "Jefes de obra, jefes de estudios y BIM managers que trabajan con planos PDF",
+      "Constrik lee planos PDF y DWG: clasifica las hojas del proyecto, calcula los kg de acero de la estructura por elemento y planta, localiza puertas, ventanas y tabiques por su código, y permite medir a escala real desde el navegador.",
+    audience: "Jefes de obra, jefes de estudios y BIM managers que trabajan con planos PDF y DWG",
     features: [
+      {
+        title: "Cálculo de armado desde el DWG",
+        description:
+          "Los kg de acero de cimentación, pilares, forjados y vigas, planta a planta y frente a lo que dice el BC3. Pinchas una cifra y ves en el plano las barras de las que sale.",
+      },
+      {
+        title: "Puertas, ventanas y tabiques localizados",
+        description:
+          "Constrik encuentra en los planos PDF los códigos de carpintería, tabiquería y acabados, los cuenta por planta y te señala los que no cuadran con el presupuesto.",
+      },
       {
         title: "Clasificación automática de páginas",
         description:
@@ -388,7 +398,7 @@ export const PRODUCTS: Product[] = [
     ],
     howItWorks: [
       {
-        title: "Sube el PDF completo",
+        title: "Sube los planos, PDF o DWG",
         description: "No hace falta separar por disciplina ni recortar páginas. Constrik clasifica todo en una pasada.",
       },
       {
@@ -413,11 +423,13 @@ export const PRODUCTS: Product[] = [
       {
         question: "¿Funciona con planos escaneados o solo nativos?",
         answer:
-          "Funciona con ambos. Para escaneos, la calidad de la calibración depende de que se vea bien una cota o referencia métrica conocida.",
+          "Puedes verlos y medir en ambos. El recuento de puertas, ventanas y tabiques necesita un PDF con texto, no escaneado, y el armado se calcula desde el DWG. Para escaneos, la calidad de la calibración depende de que se vea bien una cota o referencia métrica conocida.",
       },
     ],
     keywords: [
       "lector planos PDF IA",
+      "medición de armado DWG",
+      "kg de acero desde plano",
       "calibración escala plano",
       "medición sobre plano",
       "extracción cuadro de pilares",
@@ -425,7 +437,28 @@ export const PRODUCTS: Product[] = [
     ],
     screenshots: [
       {
-        src: "/img/producto/planos-clasificados.jpg",
+        src: "/img/producto/planos-armado-plano",
+        alt: "Armado de un forjado reticular: las barras localizadas en el plano y sus kg",
+        width: 1500,
+        height: 743,
+        example: false,
+      },
+      {
+        src: "/img/producto/planos-puertas-plano",
+        alt: "Puertas identificadas en la planta por su código, con el recuento frente al BC3",
+        width: 1500,
+        height: 743,
+        example: false,
+      },
+      {
+        src: "/img/producto/planos-armado-tabla",
+        alt: "Kg de armado por elemento y planta, comparados con el BC3",
+        width: 1500,
+        height: 700,
+        example: false,
+      },
+      {
+        src: "/img/producto/planos-clasificados",
         alt: "Páginas de los planos del proyecto clasificadas por tipo",
         width: 1502,
         height: 712,
@@ -439,7 +472,7 @@ export const PRODUCTS: Product[] = [
     category: "Obra",
     headline: "Planning y costes indirectos que se ajustan solos",
     tagline:
-      "Planning por oficios con reglas de precedencia y estimador de costes indirectos. El cronograma y el GG/BI no son hojas Excel paralelas — viven el uno del otro.",
+      "Tu obra en visión Lean Construction y en Gantt por actividades, con los hitos para la promotora y los costes indirectos ligados al plazo.",
     description:
       "Constrik combina un planificador por oficios con reglas de precedencia configurables y un estimador de costes indirectos, todo conectado al BC3 de la obra para que cualquier cambio se refleje en ambos lados.",
     audience: "Jefes de obra, planificadores y direcciones de producción",
@@ -465,9 +498,14 @@ export const PRODUCTS: Product[] = [
           "Mueves un oficio una semana y todas las dependencias se reajustan automáticamente. Sin tener que tocar 30 celdas en Excel.",
       },
       {
-        title: "Versionable y comparable",
+        title: "Dos vistas: Lean Construction y Gantt",
         description:
-          "Cada cambio queda registrado. Comparas planning ofertado vs planning real vs planning revisado.",
+          "El mismo plan como tren de trabajo por zonas y semanas, o como Gantt por actividades. Cambias de vista sin rehacer nada.",
+      },
+      {
+        title: "Hitos de obra y para la promotora",
+        description:
+          "Inicio de obra, fin de estructura, fin de fachada y fin de obra salen del plan. Añades los tuyos y eliges cuáles propones a la promotora.",
       },
     ],
     howItWorks: [
@@ -492,7 +530,7 @@ export const PRODUCTS: Product[] = [
       {
         question: "¿Lo cruzo con MS Project o Primavera?",
         answer:
-          "Constrik exporta CSV y XML para que tu equipo lo abra en MS Project si lo necesita. La planificación se hace dentro de Constrik para que sea coherente con presupuesto y obra.",
+          "El planning se exporta a Excel, con el Master Plan y el Gantt. La planificación se hace dentro de Constrik para que sea coherente con presupuesto y obra.",
       },
       {
         question: "¿Cómo se estiman los costes indirectos?",
@@ -514,13 +552,13 @@ export const PRODUCTS: Product[] = [
     ],
     screenshots: [
       {
-        src: "/img/producto/planificacion-planning.jpg",
+        src: "/img/producto/planificacion-planning",
         alt: "Planning de obra por zonas y oficios, semana a semana",
         width: 1486,
         height: 696,
       },
       {
-        src: "/img/producto/planificacion-indirectos.jpg",
+        src: "/img/producto/planificacion-indirectos",
         alt: "Costes indirectos de la obra desglosados por concepto, con la regla aplicada",
         width: 1486,
         height: 696,
@@ -609,13 +647,13 @@ export const PRODUCTS: Product[] = [
     ],
     screenshots: [
       {
-        src: "/img/producto/oficios-asignacion.jpg",
+        src: "/img/producto/oficios-asignacion",
         alt: "Partidas del presupuesto asignadas a oficios",
         width: 1486,
         height: 696,
       },
       {
-        src: "/img/producto/oficios-descompuestos.jpg",
+        src: "/img/producto/oficios-descompuestos",
         alt: "Descompuestos de una partida, línea a línea",
         width: 1502,
         height: 646,
@@ -642,7 +680,7 @@ export const PRODUCTS: Product[] = [
       {
         title: "Auditoría IA por capítulos",
         description:
-          "La IA audita el BC3 capítulo a capítulo en 8 dimensiones. Detecta partidas faltantes que las reglas no pueden ver.",
+          "La IA audita el BC3 capítulo a capítulo en 6 dimensiones. Detecta partidas faltantes que las reglas no pueden ver.",
       },
       {
         title: "Triangulación BC3 ↔ IFC ↔ Planos",
@@ -667,7 +705,7 @@ export const PRODUCTS: Product[] = [
       },
       {
         title: "Audita con IA por capítulos",
-        description: "La IA revisa cada capítulo buscando lo que falta en las 8 dimensiones.",
+        description: "La IA revisa cada capítulo buscando lo que falta en las 6 dimensiones.",
       },
       {
         title: "Triangula con IFC y planos",
@@ -704,17 +742,24 @@ export const PRODUCTS: Product[] = [
     ],
     screenshots: [
       {
-        src: "/img/producto/auditoria-hallazgos.jpg",
+        src: "/img/producto/auditoria-hallazgos",
         alt: "Auditoría del presupuesto: incidencias priorizadas y mediciones que no cuadran",
         width: 1500,
         height: 704,
         example: false,
       },
       {
-        src: "/img/producto/auditoria-presupuesto.jpg",
+        src: "/img/producto/auditoria-presupuesto",
         alt: "Presupuesto BC3 leído por capítulos y partidas",
         width: 1486,
         height: 696,
+      },
+      {
+        src: "/img/producto/planos-elementos-tabla",
+        alt: "Elementos leídos en los planos, por tipo y planta, frente a las unidades del BC3",
+        width: 1500,
+        height: 700,
+        example: false,
       },
     ],
   },

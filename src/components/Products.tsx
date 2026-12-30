@@ -14,7 +14,7 @@ export function Products() {
           </h2>
           <p className="mt-4 text-[15px] text-slate-600 max-w-xl leading-relaxed">
             <strong className="font-semibold text-slate-900">
-              Constrik complementa tu flujo de trabajo con Presto.
+              Constrik complementa tu flujo de trabajo con Presto, de ida y vuelta.
             </strong>{" "}
             Añade solo la herramienta que necesites —trabaja sobre tu mismo
             BC3— o contrata la plataforma completa. Los siete productos

@@ -2,10 +2,10 @@ import { CtaButton } from "./CtaButton";
 import type { Tweaks } from "@/lib/tweaks";
 import { TRIAL_PATH } from "@/lib/trial";
 
-const PRICE_EUR_REF = 250;
-
 const FEATURES = [
   "Auditoría BC3/IFC/Planos",
+  "Cálculo de armado desde DWG",
+  "Asistente para preguntar a tus estudios",
   "Generación de descompuestos y asignación de oficios",
   "Estimación desde Base de Datos y comparativos automáticos de ofertas",
   "Planning por actividades",
@@ -24,11 +24,11 @@ export function Pricing({ t }: { t: Tweaks }) {
               Precio
             </p>
             <h2 className="font-logo font-bold text-[#1A1A2E] text-3xl lg:text-4xl tracking-tight leading-tight">
-              Cuota fija anual, según tu volumen de estudios.
+              Una cuota fija anual, a medida de tu constructora.
             </h2>
             <p className="mt-5 text-[15px] text-slate-600 leading-relaxed max-w-md">
-              Estimamos contigo los estudios que harás en el año y fijamos una
-              cuota con margen. Sabes lo que pagas desde el primer día.
+              La calculamos contigo según cómo trabaja tu empresa y lo que
+              necesitas de Constrik. Sabes lo que pagas desde el primer día.
             </p>
             <div className="mt-8 rounded-xl border border-slate-200 bg-slate-50 p-5 max-w-md">
               <p className="font-semibold text-slate-900 text-[15px]">
@@ -48,16 +48,15 @@ export function Pricing({ t }: { t: Tweaks }) {
           </div>
           <div className="rounded-2xl border border-slate-200 bg-white p-8 lg:p-10">
             <p className="text-[12px] font-mono uppercase tracking-wider text-slate-500 mb-2">
-              Referencia orientativa
+              Qué incluye
             </p>
-            <div className="flex items-baseline gap-2 mb-1">
-              <span className="text-5xl lg:text-6xl font-bold text-[#1A1A2E] font-logo tracking-tight">
-                ~{PRICE_EUR_REF}&nbsp;€
-              </span>
-              <span className="text-slate-500 text-base">/ estudio</span>
-            </div>
-            <p className="text-sm text-slate-500 mb-7">
-              IVA no incluido. La cuota anual se cierra en la demo.
+            <p className="font-logo font-bold text-[#1A1A2E] text-2xl lg:text-3xl tracking-tight leading-tight">
+              Configuración inicial + cuota anual
+            </p>
+            <p className="mt-3 text-sm text-slate-600 leading-relaxed mb-7">
+              La configuración inicial es un pago único: cargamos tu histórico
+              y adaptamos oficios, descompuestos y reglas a tu forma de
+              trabajar. Las dos cifras se cierran en la demo.
             </p>
             <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3 text-[14.5px] text-slate-700">
               {FEATURES.map((line) => (

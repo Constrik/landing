@@ -9,6 +9,16 @@ export const metadata: Metadata = {
   description:
     "Sube el BC3 de un presupuesto y recibe gratis el BC3 con los descompuestos generados y el Excel de costes directos con una pestaña por oficio.",
   alternates: { canonical: "/prueba" },
+  openGraph: {
+    type: "website",
+    locale: "es_ES",
+    url: "/prueba",
+    siteName: "Constrik",
+    title: "Prueba gratis con tu BC3 · Constrik",
+    description:
+      "Sube un BC3 y recíbelo desglosado en descompuestos y ordenado por oficios.",
+    images: [{ url: "/assets/og-constrik.png", width: 1200, height: 630 }],
+  },
 };
 
 const RESULTADOS = [
