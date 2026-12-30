@@ -1,3 +1,4 @@
+import { Assistant } from "@/components/Assistant";
 import { ClosingCta } from "@/components/ClosingCta";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
@@ -6,6 +7,7 @@ import { Personas } from "@/components/Personas";
 import { Pillars } from "@/components/Pillars";
 import { Pricing } from "@/components/Pricing";
 import { Products } from "@/components/Products";
+import { Trust } from "@/components/Trust";
 import { PROD_TWEAKS } from "@/lib/tweaks";
 
 export default function Page() {
@@ -15,8 +17,10 @@ export default function Page() {
       <Nav t={t} />
       <main>
         <Hero t={t} />
+        <Trust />
         <Pillars />
         <Products />
+        <Assistant />
         <Personas />
         <Pricing t={t} />
         <ClosingCta t={t} />

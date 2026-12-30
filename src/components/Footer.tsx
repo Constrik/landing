@@ -100,7 +100,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-slate-100 flex flex-col md:flex-row items-start md:items-center gap-2 text-[11.5px] text-slate-400">
+        <div className="mt-12 pt-6 border-t border-slate-100 flex flex-col md:flex-row items-start md:items-center gap-2 text-[11.5px] text-slate-500">
           <span>Constrik Intelligence, S.L. · NIF B88773114</span>
           <span className="hidden md:inline">·</span>
           <span>Castelldefels (Barcelona), España</span>

@@ -13,7 +13,7 @@ import { getAllSlugs, getProductBySlug } from "@/lib/products";
 import { PROD_TWEAKS } from "@/lib/tweaks";
 
 const SITE_URL = "https://constrik.com";
-const OG_IMAGE = `${SITE_URL}/assets/constrik-icon-navy-bg.png`;
+const OG_IMAGE = `${SITE_URL}/assets/og-constrik.png`;
 
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -49,7 +49,7 @@ export async function generateMetadata({
         {
           url: OG_IMAGE,
           width: 1200,
-          height: 1200,
+          height: 630,
           alt: product.name,
         },
       ],
@@ -110,17 +110,6 @@ export default async function ProductPage({
           audienceType: product.audience,
         },
         provider: { "@id": `${SITE_URL}#organization` },
-        offers: {
-          "@type": "Offer",
-          price: "250",
-          priceCurrency: "EUR",
-          priceSpecification: {
-            "@type": "UnitPriceSpecification",
-            price: "250",
-            priceCurrency: "EUR",
-            unitText: "estudio",
-          },
-        },
       },
       {
         "@type": "FAQPage",
@@ -143,10 +132,12 @@ export default async function ProductPage({
       <main>
         <ProductHero product={product} t={t} />
         <ProductFeatures features={product.features} />
-        {product.screenshots[1] && (
+        {product.screenshots.length > 1 && (
           <section className="bg-white">
-            <div className="max-w-6xl mx-auto px-6 lg:px-8 pt-20">
-              <ProductScreenshot shot={product.screenshots[1]} />
+            <div className="max-w-6xl mx-auto px-6 lg:px-8 pt-20 space-y-16">
+              {product.screenshots.slice(1).map((shot) => (
+                <ProductScreenshot key={shot.src} shot={shot} />
+              ))}
             </div>
           </section>
         )}

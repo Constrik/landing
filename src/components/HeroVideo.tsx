@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 
 const VIDEO_SRC = "/video/demo-constrik.mp4";
-const POSTER_SRC = "/video/demo-constrik-poster.jpg";
+const POSTER_SRC = "/video/demo-constrik-poster.webp";
 
 /**
  * Vídeo de demo del hero. Alojado en la propia landing (sin cookies de
@@ -35,8 +35,7 @@ export function HeroVideo() {
         <button
           type="button"
           onClick={play}
-          aria-label="Reproducir el vídeo de demo de Constrik"
-          className="group absolute inset-0 flex items-end justify-center pb-[3%] sm:pb-[6%] cursor-pointer"
+          className="group absolute inset-0 flex items-end justify-center pb-[1.5%] sm:pb-[2.5%] cursor-pointer"
         >
           <span className="inline-flex items-center gap-2 sm:gap-2.5 pl-2.5 pr-3.5 py-1.5 sm:pl-4 sm:pr-5 sm:py-2.5 rounded-full bg-white text-slate-900 text-xs sm:text-sm font-medium shadow-lg transition-transform group-hover:scale-105">
             <span className="flex items-center justify-center w-5 h-5 sm:w-7 sm:h-7 rounded-full bg-[#00CED1]">

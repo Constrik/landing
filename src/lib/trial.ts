@@ -1,5 +1,6 @@
 /**
- * Prueba gratuita desde la landing: el visitante sube un BC3 y recibe por
+ * Prueba gratuita anterior al editor (`/editor-bc3`): ya no se ofrece. Queda la
+ * confirmación, para los enlaces enviados. El visitante subía un BC3 y recibía por
  * email el BC3 con descompuestos y el Excel de costes directos por oficio.
  * Habla con la API pública de Constrik (`/public/prueba`), sin cookies.
  */
@@ -7,9 +8,7 @@
 export const API_URL =
   process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") ?? "https://api.constrik.com";
 
-export const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
-
-export const TRIAL_PATH = "/prueba";
+export const EDITOR_PATH = "/editor-bc3";
 
 export async function trialFetch(path: string, init?: RequestInit) {
   const res = await fetch(`${API_URL}/public/prueba${path}`, {

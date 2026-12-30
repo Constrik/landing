@@ -15,7 +15,7 @@ export function ProductHowItWorks({ steps }: { steps: Step[] }) {
         <ol className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
             <li key={s.title} className="flex flex-col gap-3">
-              <span className="font-mono text-[12px] text-slate-400">
+              <span className="font-mono text-[12px] text-slate-500">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="text-[15.5px] font-semibold text-[#1A1A2E] leading-snug">
